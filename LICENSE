@@ -1,0 +1,60 @@
+False Banners - Freeware License
+Copyright (c) 2026 Bandalaro. All rights reserved.
+
+False Banners (the "Game") is free to download and play. It is not open source.
+The source code is private and is not licensed to anyone.
+
+1. WHAT YOU MAY DO
+   a. Download the Game from the official releases page
+      (https://github.com/Bandalaro/False_Banners_Releases) and install it on
+      any number of your own devices.
+   b. Play the Game, alone or with others, at no cost.
+   c. Stream, record and publish videos and screenshots of the Game, including
+      monetised videos and streams.
+   d. Share the official, unmodified download files with others, free of
+      charge, as long as you link back to the official releases page.
+   e. Create maps and campaigns with the Game's built-in tools and share them
+      free of charge.
+
+2. WHAT YOU MAY NOT DO
+   a. Sell, rent, lease or sublicense the Game, or charge any fee for it or
+      for access to it.
+   b. Modify, decompile, disassemble or reverse engineer the Game, or extract
+      its code, scripts or assets, except where applicable law expressly
+      permits this despite this restriction.
+   c. Use the Game's code, art, music, text, characters or name in another
+      product, or distribute modified versions of the Game.
+   d. Remove or change any copyright, license or credit notice in the Game.
+   e. Use the Game or any part of it to train machine-learning or AI models.
+
+3. OWNERSHIP
+   The Game, including its code, art, text, characters, the name "False
+   Banners" and its crest, belongs to Bandalaro. This license gives you
+   permission to use the Game as described above; it does not transfer any
+   ownership. All rights not expressly granted here are reserved.
+
+4. THIRD-PARTY COMPONENTS
+   The Game includes third-party software, fonts and audio under their own
+   licenses (the Godot Engine and Terrain3D under the MIT license, fonts under
+   the SIL Open Font License, and public-domain CC0 audio). Those licenses
+   apply to those components and are listed in THIRD_PARTY_NOTICES.md, which
+   is included with every download. Nothing in this license limits your rights
+   under them.
+
+5. NO WARRANTY
+   THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+   THE USE OF, OR INABILITY TO USE, THE GAME.
+
+6. TERMINATION
+   This license ends automatically if you break any of its terms. You must
+   then delete all copies of the Game in your possession.
+
+7. CHANGES
+   Future versions of the Game may come with a different license. The license
+   included with a version applies to that version.
+
+Questions: open an issue at https://github.com/Bandalaro/False_Banners_Releases
+or ask in the official Discord server: https://discord.gg/67VCP2nF9Q
